@@ -3,77 +3,145 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="style.css" rel="stylesheet">
     <title>ナカナカのポートフォリオ</title>
+    <!-- 可愛い丸ゴシックフォント（Zen Maru Gothic）を読み込み -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
   </head>
   <body>
-    <h1>ナカナカ</h1>
-  <img src="okinawa.designer.png">
-    
-    <h2>About</h2>
-    <p>
-      ナカナカです！<br>
-      24年間、グラフィックデザインからSNS動画・静止画制作、YouTube編集など行なっています
-    </p>
+    <div class="container">
+      <!-- ヘッダー（イラストと名前） -->
+      <header class="profile-header fade-in">
+        <div class="illust-wrap">
+          <img src="okinawa.designer.png" alt="ナカナカのイラスト" class="top-illust">
+        </div>
+        <h1>ナカナカ</h1>
+        <p class="subtitle">🌺 Okinawa Graphic &amp; Movie Designer 🌺</p>
+        
+        <!-- JavaScriptで動く可愛いおみくじボタン -->
+        <div class="lucky-box">
+          <button id="lucky-btn" class="cute-btn">✨ 今日の沖縄ラッキーカラーを占う ✨</button>
+          <p id="lucky-result" class="lucky-result"></p>
+        </div>
+      </header>
 
-    <h3>Profile</h3>
-    <ul>
-      <li>ナカナカ</li>
-      <li>沖縄県</li>
-      <li>デザイン制作</li>
-    </ul>
+      <!-- About -->
+      <section class="card fade-in">
+        <h2>About</h2>
+        <p>
+          ナカナカです！<br>
+          沖縄を拠点に24年間、グラフィックデザインからSNS動画・静止画制作、YouTube編集などを行なっています🎨✨
+        </p>
+      </section>
 
-    <h3>Skills</h3>
-    <table>
-      <tr>
-        <th>OS</th>
-        <td>mac</td>
-      </tr>
-      <tr>
-        <th>Engine, Frameworks</th>
-        <td>？？？</td>
-      </tr>
-      <tr>
-        <th>Tool, MiddleWare</th>
-        <td>？？？</td>
-      </tr>
-      <tr>
-        <th>資格・免許</th>
-        <td>Photo shopクリエイター能力検定/エキスパート など</td>
-      </tr>
-    </table>
+      <!-- Profile -->
+      <section class="card fade-in">
+        <h3>Profile</h3>
+        <ul class="cute-list">
+          <li><strong>名前：</strong>ナカナカ</li>
+          <li><strong>拠点：</strong>沖縄県 🌴</li>
+          <li><strong>仕事：</strong>グラフィック・SNS動画・YouTube編集などのデザイン制作</li>
+        </ul>
+      </section>
 
-    <h3>Works</h3>
-    <p>アピールできる活動内容を書きましょう。</p>
-    <ul>
-      <li><a href="https://www.instagram.com/chura.oki//">ナカナカのインスタグラム</a></li>
-      <li>
-        作った作品
-        <ul>
-          <li><a href="https://www.instagram.com/chura.oki//">ナカナカのインスタグラム</a></li>
-      </li>
-    </ul>
+      <!-- Skills -->
+      <section class="card fade-in">
+        <h3>Skills</h3>
+        <table>
+          <tr>
+            <th>OS</th>
+            <td>Mac</td>
+          </tr>
+          <tr>
+            <th>Design / Movie</th>
+            <td>グラフィックデザイン / SNS動画・静止画制作 / YouTube編集</td>
+          </tr>
+          <tr>
+            <th>Tool</th>
+            <td>Adobe Photoshop / Premiere Pro / Illustrator など</td>
+          </tr>
+          <tr>
+            <th>資格・免許</th>
+            <td>Photoshopクリエイター能力検定 エキスパート など</td>
+          </tr>
+        </table>
+      </section>
 
-    <h3>Contact</h3>
-    <p>SNS のアカウント</p>
-    <ul>
-     <li><a href="https://www.instagram.com/chura.oki//">ナカナカのインスタグラム</a></li>
-    </ul>
+      <!-- Works -->
+      <section class="card fade-in">
+        <h3>Works</h3>
+        <p>これまで制作したデザインや活動内容はこちらで公開しています！</p>
+        <ul class="cute-list">
+          <li>
+            <a href="https://www.instagram.com/chura.oki/" target="_blank" rel="noopener noreferrer" class="btn-link">
+              📸 ナカナカのインスタグラムを見る
+            </a>
+          </li>
+        </ul>
+      </section>
 
-    <h3>History</h3>
-    <p>学歴、職歴、アルバイト、インターン経験など。</p>
-    <table>
-      <tr>
-        <th>2025年</th>
-        <td><a href="https://zen.ac.jp/">ZEN大学</a> 入学</td>
-      </tr>
-    </table>
-<h3>好きな動画</h3>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/F8iPs_a3BE0?si=BwSaQYvst8AvHqxz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>>    
-    <h3>X(旧 Twitter)</h3>
-    <a class="twitter-timeline" data-width="400" data-height="600" href="https://twitter.com/n_yobikou?ref_src=twsrc%5Etfw">Tweets by n_yobikou</a>
-    <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-    <h3>Open Processing</h3>
-<iframe src="https://openprocessing.org/sketch/3073175/embed/" width="400" height="400"></iframe>  
+      <!-- Contact -->
+      <section class="card fade-in">
+        <h3>Contact</h3>
+        <p>ご連絡や最新情報はSNSアカウントからどうぞ！</p>
+        <ul class="cute-list">
+          <li>
+            <a href="https://www.instagram.com/chura.oki/" target="_blank" rel="noopener noreferrer">
+              Instagram (@chura.oki)
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <!-- History -->
+      <section class="card fade-in">
+        <h3>History</h3>
+        <p>これまでの経歴・学びの記録です。</p>
+        <table>
+          <tr>
+            <th>キャリア</th>
+            <td>24年間、デザイン・映像制作の現場で活動</td>
+          </tr>
+          <tr>
+            <th>2025年</th>
+            <td><a href="https://zen.ac.jp/" target="_blank" rel="noopener noreferrer">ZEN大学</a> 入学 🎓</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- 好きな動画 -->
+      <section class="card fade-in">
+        <h3>好きな動画</h3>
+        <div class="media-wrap">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/F8iPs_a3BE0?si=BwSaQYvst8AvHqxz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </section>
+
+      <!-- X (旧 Twitter) -->
+      <section class="card fade-in">
+        <h3>X (旧 Twitter)</h3>
+        <div class="media-wrap">
+          <a class="twitter-timeline" data-width="400" data-height="500" href="https://twitter.com/n_yobikou?ref_src=twsrc%5Etfw">Tweets by n_yobikou</a>
+          <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+        </div>
+      </section>
+
+      <!-- Open Processing -->
+      <section class="card fade-in">
+        <h3>Open Processing</h3>
+        <div class="media-wrap">
+          <iframe src="https://openprocessing.org/sketch/3073175/embed/" width="400" height="400"></iframe>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>&copy; 2026 Nakanaka Portfolio 🌺</p>
+      </footer>
+    </div>
+
+    <!-- JavaScriptファイルの読み込み -->
+    <script src="script.js"></script>
   </body>
 </html>
