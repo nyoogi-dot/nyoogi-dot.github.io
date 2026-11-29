@@ -2,13 +2,13 @@
         全体設定
 -------------------- */
 :root {
-  --main-coral: #ff758f;    /* ハイビスカス・コーラル */
-  --sub-ocean: #38b6ff;     /* ちゅら海スカイブルー */
-  --accent-yellow: #ffd166; /* 南国イエロー */
-  --bg-cream: #fffcf7;      /* やさしい砂浜クリーム背景 */
-  --card-bg: #ffffff;       /* カードの白 */
-  --text-color: #544747;    /* やわらかいダークブラウン */
-  --light-pink: #fff0f3;    /* 薄いピンク */
+  --main-coral: #ff758f;
+  --sub-ocean: #38b6ff;
+  --accent-yellow: #ffd166;
+  --bg-cream: #fffcf7;
+  --card-bg: #ffffff;
+  --text-color: #544747;
+  --light-pink: #fff0f3;
 }
 
 * {
